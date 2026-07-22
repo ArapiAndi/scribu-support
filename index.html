@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scribu — Support</title>
+<style>
+  :root{
+    --paper:#FBF3E2; --ink:#4A423A; --soft:#F1E4C8; --accent:#F2A25C; --muted:#8A7F70; --card:#FFFFFF;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --paper:#262119; --ink:#F0E7D6; --soft:#332C22; --muted:#B0A491; --card:#302A21; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.6; padding:48px 20px 80px;
+  }
+  main{max-width:720px; margin:0 auto}
+  .brand{display:flex; align-items:center; gap:14px; margin-bottom:8px}
+  .brand .logo{width:64px;height:64px;border-radius:16px;background:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:34px;flex:0 0 auto}
+  h1{font-size:2rem; margin:0}
+  .tag{color:var(--muted); font-size:1rem; margin:2px 0 28px}
+  h2{font-size:1.15rem; margin:30px 0 8px}
+  p,li{font-size:1rem}
+  a{color:var(--accent)}
+  .card{background:var(--card); border-radius:16px; padding:20px 22px; margin:18px 0;
+    box-shadow:0 2px 14px rgba(0,0,0,.06)}
+  .faq{background:var(--card); border-radius:16px; padding:6px 22px; margin:18px 0;
+    box-shadow:0 2px 14px rgba(0,0,0,.06)}
+  details{padding:14px 0; border-bottom:1px solid var(--soft)}
+  details:last-child{border-bottom:none}
+  summary{font-weight:600; cursor:pointer}
+  summary::marker{color:var(--accent)}
+  .cta{display:inline-block; background:var(--accent); color:#fff; text-decoration:none;
+    padding:12px 22px; border-radius:999px; font-weight:700; margin-top:8px}
+  footer{color:var(--muted); font-size:.85rem; margin-top:40px; text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><div class="logo">✏️</div><h1>Scribu</h1></div>
+  <p class="tag">Kids learn to write — letters, numbers &amp; first words · I bambini imparano a scrivere</p>
+
+  <div class="card">
+    <h2 style="margin-top:6px">Support · Supporto</h2>
+    <p>Need help, found a bug, or have a suggestion? We’d love to hear from you.<br>
+    Serve aiuto, hai trovato un problema o un’idea? Scrivici pure.</p>
+    <p><a class="cta" href="mailto:arapiandi.aa@gmail.com?subject=Scribu%20Support">✉️ arapiandi.aa@gmail.com</a></p>
+    <p style="color:var(--muted);font-size:.9rem">We usually reply within a few days · Rispondiamo di solito entro pochi giorni.</p>
+  </div>
+
+  <h2>Frequently asked questions · Domande frequenti</h2>
+  <div class="faq">
+    <details>
+      <summary>Is Scribu free of ads and purchases? · Ci sono pubblicità o acquisti?</summary>
+      <p>No. Scribu has no ads, no in-app purchases, and no external links. ·
+      No. Scribu non ha pubblicità, acquisti in-app né link esterni.</p>
+    </details>
+    <details>
+      <summary>Does it work offline? · Funziona offline?</summary>
+      <p>Yes, completely. No internet connection is needed. ·
+      Sì, completamente. Non serve alcuna connessione a internet.</p>
+    </details>
+    <details>
+      <summary>Which languages are supported? · Quali lingue sono supportate?</summary>
+      <p>13 languages with native alphabets and voice narration: Italian, English, Spanish, French,
+      German, Portuguese, Albanian, Russian, Arabic, Hindi, Bengali, Chinese and Japanese. ·
+      13 lingue con alfabeti nativi e voce narrante.</p>
+    </details>
+    <details>
+      <summary>How do I change language or reset progress? · Come cambio lingua o azzero i progressi?</summary>
+      <p>Open the gear icon on the Home screen (Parents’ Corner) to change language, toggle music,
+      or reset progress. · Apri l’icona ingranaggio nella Home (Angolo Genitori) per cambiare lingua,
+      musica o azzerare i progressi.</p>
+    </details>
+    <details>
+      <summary>Is my child’s data safe? · I dati di mio figlio sono al sicuro?</summary>
+      <p>Yes. Scribu collects no data at all; progress stays only on the device. Read the
+      <a href="./privacy.html">Privacy Policy</a>. · Sì. Scribu non raccoglie alcun dato; i progressi
+      restano solo sul dispositivo. Leggi la <a href="./privacy.html">Privacy Policy</a>.</p>
+    </details>
+  </div>
+
+  <footer>© 2026 Scribu · Developer: Andi Arapi · <a href="./privacy.html">Privacy Policy</a></footer>
+</main>
+</body>
+</html>
